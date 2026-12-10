@@ -327,6 +327,17 @@ class Mississippi(State):
             "extras": {"house_speaker": "White"},
         },
         {
+            "_scraped_name": "2026 Third Extraordinary Session",
+            "classification": "special",
+            "identifier": "20263E",
+            "name": "2026 Third Extraordinary Session",
+            "start_date": "2026-12-09",
+            # All measures (JR 1, JR 201) were introduced and acted on 12/09.
+            "end_date": "2026-12-09",
+            "active": True,
+            "extras": {"house_speaker": "White"},
+        },
+        {
             "_scraped_name": "2027 Regular Session",
             "classification": "primary",
             "identifier": "2027",
